@@ -3,7 +3,7 @@
 # 문제: McMullen's problem (d=5) (mcmullen)
 # 키워드 검수 제안
 
-코퍼스 164편 (고관련 0 / 저관련 163) 기준. 아래는 **제안**이며 config는 자동 변경되지 않습니다.
+코퍼스 147편 (고관련 0 / 저관련 146) 기준. 아래는 **제안**이며 config는 자동 변경되지 않습니다.
 
 ## 추가 후보 (판별력 순)
 
@@ -13,8 +13,8 @@ _충분한 데이터가 쌓이면 후보가 나타납니다. 탐색(explore_samp
 
 | 키워드 | 매칭 수 | 평균 관련도 |
 |---|---|---|
-| `realizab` | 7 | 0.43 |
-| `triangulation` | 27 | 0.59 |
-| `tope` | 51 | 0.65 |
-| `general position` | 7 | 1.14 |
-| `tropical` | 7 | 1.29 |
+| `realizab` | 6 | 0.5 |
+| `triangulation` | 25 | 0.56 |
+| `tope` | 46 | 0.63 |
+| `tropical` | 6 | 1.17 |
+| `general position` | 6 | 1.33 |
